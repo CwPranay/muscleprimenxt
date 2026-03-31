@@ -3,50 +3,39 @@
     {
       "id": "hero-background",
       "description": "Background image for the hero section showing the cardio area.",
-      "imageUrl": "https://picsum.photos/seed/hero-gym/1920/1080",
+      "imageUrl": "/nxtgym-5.webp",
       "imageHint": "gym cardio"
     },
     {
       "id": "about-interior",
       "description": "Image of the gym interior for the about section.",
-      "imageUrl": "https://picsum.photos/seed/about-gym/800/600",
+      "imageUrl": "/nxtgym-1.avif",
       "imageHint": "gym interior"
     },
     {
       "id": "gallery-1",
       "description": "Gallery image showing gym machines.",
-      "imageUrl": "https://picsum.photos/seed/gallery1/600/400",
+      "imageUrl": "/nxtgym-3.avif",
       "imageHint": "gym equipment"
     },
     {
       "id": "gallery-2",
       "description": "Gallery image showing the weights area.",
-      "imageUrl": "https://picsum.photos/seed/gallery2/600/400",
+      "imageUrl": "/nxtgym-4.webp",
       "imageHint": "gym weights"
     },
     {
       "id": "gallery-3",
       "description": "Gallery image showing the cardio area.",
-      "imageUrl": "https://picsum.photos/seed/gallery3/600/400",
+      "imageUrl": "/nxtgym-2.avif",
       "imageHint": "treadmills gym"
     },
     {
       "id": "gallery-4",
       "description": "Gallery image showing another angle of the gym interior.",
-      "imageUrl": "https://picsum.photos/seed/gallery4/600/400",
+      "imageUrl": "/nxtgym-5.webp",
       "imageHint": "gym space"
-    },
-    {
-      "id": "gallery-5",
-      "description": "Gallery image focusing on dumbbells.",
-      "imageUrl": "https://picsum.photos/seed/gallery5/600/400",
-      "imageHint": "dumbbells rack"
-    },
-    {
-      "id": "gallery-6",
-      "description": "Gallery image showing people working out.",
-      "imageUrl": "https://picsum.photos/seed/gallery6/600/400",
-      "imageHint": "people training"
     }
+  
   ]
 }

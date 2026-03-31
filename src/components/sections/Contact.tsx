@@ -34,7 +34,7 @@ export default function Contact() {
           </div>
           <div className="relative rounded-lg overflow-hidden h-96 md:h-full w-full min-h-[300px]">
             <iframe
-              src={`https://www.google.com/maps/embed/v1/place?key=YOUR_API_KEY_HERE&q=${encodeURIComponent(CONTACT_INFO.address)}`}
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15069.282698629802!2d73.1354978871582!3d19.224851300000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be79440ec89d45f%3A0x843108f290f794c7!2sMuscle%20Prime%20NXT%20Gym%20Pawai%20Chowk!5e0!3m2!1sen!2sin!4v1774932846479!5m2!1sen!2sin"
               width="100%"
               height="100%"
               style={{ border: 0 }}
