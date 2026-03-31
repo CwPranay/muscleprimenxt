@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Background image for the hero section showing the cardio area.",
+      "imageUrl": "https://picsum.photos/seed/hero-gym/1920/1080",
+      "imageHint": "gym cardio"
+    },
+    {
+      "id": "about-interior",
+      "description": "Image of the gym interior for the about section.",
+      "imageUrl": "https://picsum.photos/seed/about-gym/800/600",
+      "imageHint": "gym interior"
+    },
+    {
+      "id": "transformation-before",
+      "description": "Before photo for the transformation section.",
+      "imageUrl": "https://picsum.photos/seed/before-trans/600/800",
+      "imageHint": "overweight man"
+    },
+    {
+      "id": "transformation-after",
+      "description": "After photo for the transformation section.",
+      "imageUrl": "https://picsum.photos/seed/after-trans/600/800",
+      "imageHint": "fit man"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Gallery image showing gym machines.",
+      "imageUrl": "https://picsum.photos/seed/gallery1/600/400",
+      "imageHint": "gym equipment"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Gallery image showing the weights area.",
+      "imageUrl": "https://picsum.photos/seed/gallery2/600/400",
+      "imageHint": "gym weights"
+    },
+    {
+      "id": "gallery-3",
+      "description": "Gallery image showing the cardio area.",
+      "imageUrl": "https://picsum.photos/seed/gallery3/600/400",
+      "imageHint": "treadmills gym"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Gallery image showing another angle of the gym interior.",
+      "imageUrl": "https://picsum.photos/seed/gallery4/600/400",
+      "imageHint": "gym space"
+    },
+    {
+      "id": "gallery-5",
+      "description": "Gallery image focusing on dumbbells.",
+      "imageUrl": "https://picsum.photos/seed/gallery5/600/400",
+      "imageHint": "dumbbells rack"
+    },
+    {
+      "id": "gallery-6",
+      "description": "Gallery image showing people working out.",
+      "imageUrl": "https://picsum.photos/seed/gallery6/600/400",
+      "imageHint": "people training"
+    }
+  ]
 }
