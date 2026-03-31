@@ -42,18 +42,6 @@ export const PROGRAMS = [
   { icon: HeartPulse, title: 'Cardio Workouts', description: 'Improve your heart health and endurance with our wide range of modern cardio machines.' },
 ];
 
-export const TRANSFORMATION_CONTENT = {
-  title: 'Real Results, Real People',
-  beforeImage: PlaceHolderImages.find(p => p.id === 'transformation-before'),
-  afterImage: PlaceHolderImages.find(p => p.id === 'transformation-after'),
-  story: {
-    before: '94kg',
-    after: '86kg',
-    name: 'Rohan S.',
-    quote: '"Joining this gym was the best decision. The trainers are amazing and helped me lose 8kg in 3 months!"',
-  }
-};
-
 export const TRAINERS = [
   { name: 'Vikram Singh', role: 'Head Coach & Fat Loss Expert', description: 'With over 10 years of experience, Vikram specializes in creating effective fat loss and body recomposition plans.' },
   { name: 'Priya Sharma', role: 'Strength & Conditioning Coach', description: 'Priya is passionate about helping members build strength, improve their form, and reach new personal records.' },

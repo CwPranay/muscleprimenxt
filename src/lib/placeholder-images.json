@@ -13,18 +13,6 @@
       "imageHint": "gym interior"
     },
     {
-      "id": "transformation-before",
-      "description": "Before photo for the transformation section.",
-      "imageUrl": "https://picsum.photos/seed/before-trans/600/800",
-      "imageHint": "overweight man"
-    },
-    {
-      "id": "transformation-after",
-      "description": "After photo for the transformation section.",
-      "imageUrl": "https://picsum.photos/seed/after-trans/600/800",
-      "imageHint": "fit man"
-    },
-    {
       "id": "gallery-1",
       "description": "Gallery image showing gym machines.",
       "imageUrl": "https://picsum.photos/seed/gallery1/600/400",

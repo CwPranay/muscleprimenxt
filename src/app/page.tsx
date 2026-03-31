@@ -4,7 +4,6 @@ import Hero from '@/components/sections/Hero';
 import Stats from '@/components/sections/Stats';
 import About from '@/components/sections/About';
 import Programs from '@/components/sections/Programs';
-import Transformation from '@/components/sections/Transformation';
 import Trainers from '@/components/sections/Trainers';
 import Plans from '@/components/sections/Plans';
 import Gallery from '@/components/sections/Gallery';
@@ -21,7 +20,6 @@ export default function Home() {
         <Stats />
         <About />
         <Programs />
-        <Transformation />
         <Trainers />
         <Plans />
         <Gallery />
